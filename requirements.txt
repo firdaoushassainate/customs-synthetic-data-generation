@@ -1,0 +1,12 @@
+-r requirements-base.txt
+# SDV version documented in the internship report.
+sdv==1.38.0
+# Compatible quality-report API; newer SDMetrics versions can break SDV 1.38.
+sdmetrics==0.28.1
+# Visualization for the historical benchmark figure.
+matplotlib==3.10.8
+# Core transitive packages pinned to the verified benchmark environment.
+copulas==0.15.0
+ctgan==0.13.0
+rdt==2.1.0
+torch==2.5.1
