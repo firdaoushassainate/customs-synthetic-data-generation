@@ -1,0 +1,43 @@
+# Python and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+
+# Generated artifacts
+outputs/
+*.xlsx
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.log
+
+# Reviewed datasets
+*.csv
+!data/synthetic/*.csv
+!results/reported_metrics.csv
+
+# Private materials and credentials
+private/
+private-audit/
+PRIVATE_REVIEW/
+internal/
+*.pdf
+!docs/internship_report_FR.pdf
+!docs/defense_presentation_FR.pdf
+*.pptx
+*.docx
+*.zip
+*.tex
+*.pem
+*.key
+credentials.json
+.DS_Store
+Thumbs.db
